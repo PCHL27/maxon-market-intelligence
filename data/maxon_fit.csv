@@ -1,0 +1,11 @@
+company_name,possible_maxon_product,fit_reason,priority,notes
+Tecan Group Ltd.,EC-i 40 Compact Drive,High-precision pipetting requires compact and highly repeatable rotary motion for syringe pumps,High,maxon EC-i motors are used in liquid handling robotics for precise volume control
+Tecan Group Ltd.,EPOS4 Controller,Closed-loop control for multi-axis pipetting heads requires smart motion controllers,High,EPOS4 enables precise position and torque control for pipetting sequences
+Hamilton Bonaduz AG,EC-i 40 Compact Drive,Precision robotic liquid handling arms require compact brushless motors with high repeatability,High,Hamilton systems demand sub-microliter precision – ideal fit for maxon EC-i
+Hamilton Bonaduz AG,GP 32 Planetary Gearhead,Integrated gearheads for torque amplification in robotic arm joints,Medium,Hamilton robotic systems often integrate gearhead-motor combinations
+Eppendorf SE,EC flat 32,Flat motor format suits compact handheld and benchtop pipetting instruments,Medium,Eppendorf devices are space-constrained – EC flat motors fit well
+Eppendorf SE,EPOS4 Compact 50/5,Standalone controller for semi-automated pipettors,Low,Potential for next-gen electronic pipettors
+"Beckman Coulter, Inc.",EC-i 52 Brushless Motor,High-throughput diagnostic automation systems require robust continuous-duty motors,High,Beckman Coulter systems run 24/7 in clinical labs – reliability is critical
+"Agilent Technologies, Inc.",EC-i 40 Compact Drive,Sample preparation robots need precision micro-movement in compact format,Medium,Agilent analytical workflows use small robotic arms with fine positioning needs
+Thermo Fisher Scientific Inc.,EC-i 52 Brushless Motor,Large-scale lab automation platforms require high-reliability drive solutions,High,Thermo Fisher runs large automated platforms where motor reliability is key
+Thermo Fisher Scientific Inc.,EPOS4 Controller,Multi-axis automation control for complex liquid handling robotics,High,EPOS4 can handle multi-axis coordination in complex Thermo Fisher systems

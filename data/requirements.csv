@@ -1,0 +1,9 @@
+sub_market,requirement,importance,implication_for_maxon
+Lab Automation - Liquid Handling,High positional repeatability (< 1 µm),Critical,maxon EC-i motors with EPOS4 deliver closed-loop precision – direct fit
+Lab Automation - Liquid Handling,Compact motor form factor,Critical,Space is extremely limited in pipetting heads – EC flat and EC-i series are ideal
+Lab Automation - Liquid Handling,Low noise and vibration,High,Lab environments require quiet operation – brushless EC motors have low vibration
+Lab Automation - Liquid Handling,Cleanroom and chemical compatibility,High,Motors must tolerate sterilization agents and cleanroom conditions
+Lab Automation - Liquid Handling,Long service life and high duty cycle,High,Lab automation systems run continuously – maxon quality directly addresses this
+Lab Automation - Liquid Handling,Fast and responsive motion control,High,Quick pipetting cycles require rapid start-stop control – EPOS4 controllers key
+Lab Automation - Liquid Handling,Customization and integration flexibility,Medium,OEMs like Tecan or Hamilton often require tailored motor-gearhead combinations
+Lab Automation - Liquid Handling,Regulatory compliance (IVD / ISO 13485),Medium,Devices used in diagnostics must meet quality standards – maxon is ISO 13485 certified
