@@ -57,13 +57,13 @@ companies["longitude"] = pd.to_numeric(companies["longitude"], errors="coerce")
 st.title("Market Intelligence Tool")
 st.caption("Enhanced MVP – Erfassung relevanter Unternehmen, maxon Fit, Wettbewerb, Anforderungen und Kontakte pro Sub-Markt")
 
-with st.expander("So benutzt du die Demo", expanded=True):
+with st.expander("Demo", expanded=True):
     st.markdown(
         """
         1. Wähle links einen **Sub-Markt** und optional ein **Land** aus.
         2. Sieh dir unten die **Firmenliste** und die **Weltkarte** an.
         3. Wähle eine Firma aus, um Details zu sehen.
-        4. Nutze die **Enhanced Tabs** für maxon Fit, Anforderungen, Wettbewerb und Kontakte.
+        4. Nutze die **Enhanced Tabs** für maxon Fit, Anforderungen, Wettbewerb und Kontakte (aktuell nur auf Englisch da CSVs mit KI erzeugt).
         5. Unter Sub-Markt-Informationen findest du die wichtigsten Marktdaten.
         """
     )
@@ -75,9 +75,6 @@ with st.sidebar:
     selected_submarket = st.selectbox("1. Sub-Markt wählen", submarket_options)
     selected_country = st.selectbox("2. Land filtern", country_options)
     search_term = st.text_input("3. Suche nach Firma, Stadt oder Anwendung")
-    st.divider()
-    st.markdown("**Tipp für die Demo:**")
-    st.write("Wähle zuerst 'Alle' Länder, damit die Weltkarte mehr Punkte zeigt.")
 
 filtered = apply_filters(companies, selected_submarket, selected_country, search_term)
 
